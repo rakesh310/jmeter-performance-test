@@ -34,4 +34,4 @@ jmeter -n -t twitter_load_test_html.jmx -l results.jtl -e -o reports
 - For heavy testing, consider using a staging or mock endpoint.
 
 ---
-**Author**: Your Name
+**Author**: Rakesh Kumar
